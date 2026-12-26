@@ -44,18 +44,9 @@ This project uses **#23, Chess club with ladder board**, one of the niches liste
 - [Form error](screenshots/form-error.png) shows a rejected email with field-level feedback.
 - [Form success](screenshots/form-valid.png) shows the confirmation and the newly saved challenge.
 
-## Oral defence · 5–7 minutes
-
-1. Show the README, the seed arithmetic and the Home footer. Explain the audience and the two calls to action.
-2. Switch to a 375 px viewport. Show one-column cards and open the mobile menu. Explain why the cards use Grid and the navigation uses Flexbox.
-3. On Ladder, choose **Premier**, then type `Catalan` to go from six players to two to one. In [`js/main.js`](js/main.js), explain how `data-division`, the search input and the `hidden` property work together.
-4. On Challenge, submit an invalid email, then correct it and submit with a future date. Refresh to show the entry persisted in this browser.
-5. For a live edit, change the challenge name field's `minlength` from `3` to `5`, show that a four-character name is rejected, and restore the original value.
-
 ## AI tools used
 
 - Antigravity assisted with checking the seed arithmetic, scaffolding the early HTML and Grid layout, and reviewing the Elo formula.
-- ChatGPT reviewed the exam rubric, added responsive navigation, refined accessibility and validation, verified the browser flows, and helped prepare the screenshot evidence and defence notes.
 
 ## Image credits
 
